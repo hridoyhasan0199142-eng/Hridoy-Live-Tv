@@ -1,0 +1,16 @@
+HRIDOY TV APK তৈরি করার নিয়ম (বাংলা)
+
+১) GitHub-এ নতুন repository তৈরি করুন: hridoy-tv-android
+২) এই ZIP extract করুন।
+৩) HridoyTV_AndroidTV ফোল্ডারের ভেতরের সব ফাইল ও ফোল্ডার repository-র root-এ upload করুন।
+   .github ফোল্ডারসহ upload করতে হবে। এর মধ্যে workflows/android.yml আছে।
+৪) GitHub repository-তে Actions tab খুলুন।
+৫) Build HRIDOY TV APK workflow নির্বাচন করে Run workflow চাপুন।
+৬) Build সফল হলে workflow run-এর নিচে Artifacts থেকে HRIDOY-TV-APK.zip download করুন।
+৭) ZIP extract করলে app-debug.apk পাবেন।
+
+গুরুত্বপূর্ণ:
+- MainActivity.java-তে HOME_URL এখন http://192.168.1.101:8080/ সেট করা আছে।
+- ফোনের Wi-Fi IP আলাদা হলে MainActivity.java-তে HOME_URL বদলে আবার build করতে হবে।
+- ফোনে Termux/Nginx চালু থাকতে হবে এবং TV ও ফোন একই Wi-Fi-তে থাকতে হবে।
+- এই ZIP হলো build project, APK নয়। GitHub Actions-এ build হওয়ার পর APK পাওয়া যাবে।
