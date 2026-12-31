@@ -101,7 +101,7 @@ jobs:
 
       - name: Build APK
         run: |
-          gradle --no-daemon clean assembleDebug --stacktrace
+          gradle --no-daemon clean assembleDebug --stacktrace --info
 
       - name: Upload HRIDOY TV APK
         if: success()
